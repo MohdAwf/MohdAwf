@@ -1,4 +1,4 @@
-<a href="https://mohdawf.github.io"><img src="assets/hero.gif" alt="An animated 3D me, waving among floating nuts and bolts. Open my portfolio." width="100%"></a>
+<a href="https://mohdawf.github.io"><img src="assets/hero.gif" alt="An anime version of me in a grey suit. I turn around as the light comes up, and nuts and bolts rise around me. Open my portfolio." width="100%"></a>
 
 I'm Mohamed Awf Bobber. I build AI and automation for factory floors. By day I'm the AI and automation engineer, and the NetSuite administrator, at a metal products manufacturer in the UAE.
 
