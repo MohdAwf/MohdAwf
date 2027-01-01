@@ -25,7 +25,7 @@
 
 ### Things I built
 
-<a href="https://github.com/MohdAwf/factory-software"><img src="assets/factory.gif" width="100%" alt="Factory software: a steel bar is cut, forged, threaded and packed while the planner, the ERP gateway and the assistant do their work"></a>
+<a href="https://github.com/MohdAwf/factory-software"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/factory-still.jpg"><source type="image/avif" srcset="assets/factory.avif"><img src="assets/factory.webp" width="100%" alt="Factory software: a steel bar is cut, forged, threaded and packed while the planner, the ERP gateway and the assistant do their work"></picture></a>
 
 **[Factory software](https://github.com/MohdAwf/factory-software)** plans production, protects the ERP, reads packing lists and asks before it saves. The page is public, the source is private.
 
