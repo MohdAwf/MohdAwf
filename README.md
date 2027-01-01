@@ -53,7 +53,7 @@ Eight more, with the code on request:
 
 ### Languages and tools
 
-<img src="assets/tools.svg" width="100%" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, three.js, Tailwind CSS, PostgreSQL, Redis, Docker, Supabase, MongoDB, MySQL, TensorFlow, OpenCV, pandas, n8n, Git, GitHub Actions, Flutter, Android, Java, C++, C, Django, Angular and Linux">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/tools-still.png"><source type="image/avif" srcset="assets/tools.avif"><img src="assets/tools.webp" width="100%" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, three.js, Tailwind CSS, PostgreSQL, Redis, Docker, Supabase, MongoDB, MySQL, TensorFlow, OpenCV, pandas, n8n, Git, GitHub Actions, Flutter, Android, Java, C++, C, Django, Angular and Linux"></picture>
 
 <p></p>
 
