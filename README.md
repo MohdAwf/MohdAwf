@@ -1,4 +1,4 @@
-<p align="center"><a href="https://mohdawf.github.io"><img src="assets/night-shift.gif" width="100%" alt="Pixel art: me at night in a workshop, headphones on, in front of three screens with a production plan, code and a packing list. A cat sleeps on the shelf."></a></p>
+<p align="center"><a href="https://mohdawf.github.io"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/night-shift-still.png"><img src="assets/night-shift.webp" width="100%" alt="Pixel art: me at night in a workshop, headphones on, in front of three screens with a production plan, code and a packing list. A cat sleeps on the shelf."></picture></a></p>
 
 <h1 align="center">Hi 👋, I'm Awf Bobber</h1>
 
