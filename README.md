@@ -62,7 +62,7 @@ Eight more, with the code on request:
 
 ### Open to discuss
 
-<a href="https://mohdawf.github.io"><img src="assets/hero.gif" width="100%" alt="The anime me turns around as the light comes up, and my name appears: AWF BOBBER. Click to open my portfolio."></a>
+<a href="https://mohdawf.github.io"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.jpg"><source type="image/avif" srcset="assets/hero.avif"><img src="assets/hero.webp" width="100%" alt="The anime me turns around as the light comes up, and my name appears: AWF BOBBER. Click to open my portfolio."></picture></a>
 
 A job, a project, or a slow process you're tired of. Write to **mohamedawfofficial@gmail.com**.
 
