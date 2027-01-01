@@ -29,23 +29,11 @@
 
 **[Factory software](https://github.com/MohdAwf/factory-software)** plans production, protects the ERP, reads packing lists and asks before it saves. The page is public, the source is private.
 
-<p>
-<a href="https://github.com/MohdAwf/docmind-rag"><img src="assets/card-docmind.png" width="49.5%" alt="DocMind answers questions about PDFs, names the file and page, and says when it doesn't know. Code on GitHub."></a>
-<a href="https://github.com/MohdAwf/ops-agent-system"><img src="assets/card-ops.png" width="49.5%" alt="Ops Agent refunds small orders itself and stops for a person on large ones. Code on GitHub."></a>
-</p>
+<p><a href="https://github.com/MohdAwf/docmind-rag"><img src="assets/card-docmind.png" width="50%" alt="DocMind answers questions about PDFs, names the file and page, and says when it doesn't know. Code on GitHub."></a><a href="https://github.com/MohdAwf/ops-agent-system"><img src="assets/card-ops.png" width="50%" alt="Ops Agent refunds small orders itself and stops for a person on large ones. Code on GitHub."></a></p>
 
 Eight more, with the code on request:
 
-<p>
-<a href="https://mohdawf.github.io/#work"><img src="assets/p-ppe-vision-guard.png" width="24.6%" alt="PPE Guard checks photos for safety gear"></a>
-<a href="https://mohdawf.github.io/#work"><img src="assets/p-salarysync-ae.png" width="24.6%" alt="SalarySync: payroll for small UAE companies"></a>
-<a href="https://mohdawf.github.io/#work"><img src="assets/p-invotrack-ae.png" width="24.6%" alt="InvoTrack: VAT invoices and stock for small shops"></a>
-<a href="https://mohdawf.github.io/#work"><img src="assets/p-jobmatch-agent.png" width="24.6%" alt="JobMatch scores a resume against a job"></a>
-<a href="https://mohdawf.github.io/#work"><img src="assets/p-recoverflow.png" width="24.6%" alt="RecoverFlow wins back failed payments"></a>
-<a href="https://mohdawf.github.io/#work"><img src="assets/p-studioflow.png" width="24.6%" alt="StudioFlow: client board and proposals for solo studios"></a>
-<a href="https://mohdawf.github.io/#work"><img src="assets/p-contentforge-ai.png" width="24.6%" alt="ContentForge turns long drafts into posts"></a>
-<a href="https://mohdawf.github.io/#work"><img src="assets/p-echoclip.png" width="24.6%" alt="EchoClip: one transcript in, four pieces out"></a>
-</p>
+<p><a href="https://mohdawf.github.io/#work"><img src="assets/p-ppe-vision-guard.png" width="25%" alt="PPE Guard checks photos for safety gear"></a><a href="https://mohdawf.github.io/#work"><img src="assets/p-salarysync-ae.png" width="25%" alt="SalarySync: payroll for small UAE companies"></a><a href="https://mohdawf.github.io/#work"><img src="assets/p-invotrack-ae.png" width="25%" alt="InvoTrack: VAT invoices and stock for small shops"></a><a href="https://mohdawf.github.io/#work"><img src="assets/p-jobmatch-agent.png" width="25%" alt="JobMatch scores a resume against a job"></a><a href="https://mohdawf.github.io/#work"><img src="assets/p-recoverflow.png" width="25%" alt="RecoverFlow wins back failed payments"></a><a href="https://mohdawf.github.io/#work"><img src="assets/p-studioflow.png" width="25%" alt="StudioFlow: client board and proposals for solo studios"></a><a href="https://mohdawf.github.io/#work"><img src="assets/p-contentforge-ai.png" width="25%" alt="ContentForge turns long drafts into posts"></a><a href="https://mohdawf.github.io/#work"><img src="assets/p-echoclip.png" width="25%" alt="EchoClip: one transcript in, four pieces out"></a></p>
 
 ### What they add up to
 
