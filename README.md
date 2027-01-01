@@ -10,7 +10,7 @@
 <a href="mailto:mohamedawfofficial@gmail.com"><img src="assets/btn-email.svg" height="54" alt="Email me"></a>
 </p>
 
-<a href="https://mohdawf.github.io/#work"><img align="right" src="assets/me.gif" width="48%" alt="An anime version of me in a grey suit, holding up one project after another"></a>
+<a href="https://mohdawf.github.io/#work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/me-still.jpg"><source type="image/avif" srcset="assets/me.avif"><img align="right" src="assets/me.webp" width="48%" alt="An anime version of me in a grey suit, holding up one project after another"></picture></a>
 
 ### About me
 
